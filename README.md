@@ -119,8 +119,6 @@ Production Application & Dashboards
 
 **Tech:** Corrective RAG · BGE-M3 · BM25 · n8n · Flask · Streamlit · Multimodal AI
 
-[View Nexus v1.1 →](https://github.com/shahd-ai/Nexus_v1.1) · [View Nexus →](https://github.com/shahd-ai/Nexus)
-
 ## 3. BVMT Analytics — Tunisian Stock Market AI & Financial NLP
 - Company-specific **LSTM** forecasting with **Monte Carlo uncertainty estimation** and confidence intervals.
 - Financial **NLP pipeline** (web scraping, **CamemBERT**, LSTM) turning French financial news into sentiment scores.
@@ -133,9 +131,18 @@ Production Application & Dashboards
 - Reproduced a **JASA** research paper and benchmarked **RLT** models against **Random Forest** and **Extra Trees** in Python.
 - Built an experiment-tracking platform with **FastAPI**, **Symfony**, and **MLflow**.
 
-**Tech:** Python · Scikit-learn · FastAPI · Symfony · MLflow
+**Tech:** Python · Scikit-learn · FastAPI · Symfony · MLflow · Streamlit
 
-## 5. FIFA World Cup 2022 Analysis
+[View RLT Pipeline (Nexus_v1.1) →](https://github.com/shahd-ai/Nexus_v1.1)
+
+## 5. Health Insurance ML — Claims, Segmentation & Fraud Detection
+- Applied ML pipeline on health insurance data (`dataassurance.csv`) covering **claims cost regression (Random Forest)**, **client segmentation (KMeans)**, and **fraud / anomaly detection (Isolation Forest)** for DSO monitoring.
+
+**Tech:** Python · Scikit-learn · Random Forest · KMeans · Isolation Forest · Jupyter
+
+[View Health Insurance ML (Nexus) →](https://github.com/shahd-ai/Nexus)
+
+## 6. FIFA World Cup 2022 Analysis
 - Built an **ETL pipeline** and **Data Warehouse** integrating six datasets with **DAX KPIs**.
 - Delivered interactive **Power BI** dashboards via a **Vercel-hosted** web app.
 
@@ -148,8 +155,8 @@ Production Application & Dashboards
 | Repository | Description | Stack |
 |---|---|---|
 | [**Bvmt**](https://github.com/Yacineeeen/Bvmt) | BVMT Analytics — Tunisian stock market forecasting (LSTM + Monte Carlo) & financial NLP | Python · LSTM · CamemBERT · HTML |
-| [**Nexus_v1.1**](https://github.com/shahd-ai/Nexus_v1.1) | Multimodal insurance claim triage with Corrective RAG (BGE-M3 + BM25 + RRF) & n8n agents | Python · RAG · Jupyter · n8n |
-| [**Nexus**](https://github.com/shahd-ai/Nexus) | Core Nexus CarClaim AI multimodal insurance claim triage prototype | Python · Jupyter · NLP · Vision |
+| [**Nexus_v1.1**](https://github.com/shahd-ai/Nexus_v1.1) | Reinforcement Learning Tree (RLT) — End-to-end ML pipeline, benchmarking & MLflow | Python · RLT · MLflow · Streamlit |
+| [**Nexus**](https://github.com/shahd-ai/Nexus) | Health Insurance ML — Claims cost prediction, client clustering & fraud detection | Python · Scikit-learn · Jupyter |
 | [**thalessemia_backend_mytask**](https://github.com/Yacineeeen/thalessemia_backend_mytask) | .NET backend API for thalassemia patient data, treatment tracking & clinical support | C# · .NET · SQL Express |
 | [**thalessemia_Frontend_mytaskk**](https://github.com/Yacineeeen/thalessemia_Frontend_mytaskk) | Frontend web interface for the thalassemia medical management platform | Angular · JavaScript |
 | [**AgriFarm_Website**](https://github.com/Yacineeeen/AgriFarm_Website) | Digital agriculture web platform for managing and monitoring farming projects | Symfony · PHP · CSS |
