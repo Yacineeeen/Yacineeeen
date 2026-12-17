@@ -88,6 +88,7 @@ Production Application & Dashboards
 ### Data Science Intern — NaSoft *(07/2026 – 08/2026)*
 - Developed **BVMT Analytics**, an AI-powered platform for Tunisian stock market forecasting using company-specific **LSTM** models with **Monte Carlo uncertainty estimation** and confidence intervals.
 - Built a financial **NLP pipeline** (web scraping, **CamemBERT**, LSTM) to convert French financial news into sentiment scores.
+- [View BVMT Repository →](https://github.com/Yacineeeen/Bvmt)
 
 ### Data Science Intern — BH Bank *(07/2025 – 08/2025)*
 - Designed and engineered an automated processing pipeline to extract, clean, and structure complex **Arabic text** from official land titles.
@@ -110,19 +111,31 @@ Production Application & Dashboards
 
 **Tech:** Python · LangGraph · Qwen2.5-Coder · LoRA · ChromaDB · LightGBM · Pydantic v2 · Docker
 
+[View Repository (Private Collaborator) →](https://github.com/wiem2002/Multi-Agents-Pipeline-DevOps-MLOps)
+
 ## 2. Nexus CarClaim AI — Multimodal Insurance Claim Triage
 - Developed the **Corrective RAG agent**: hybrid retrieval (**BGE-M3 + BM25** with **RRF fusion**) and a deterministic layer that verifies every LLM citation against contract clauses.
 - Orchestrated **Document and Vision agents** via an **n8n workflow**, **Flask API**, and **Streamlit** interface.
 
 **Tech:** Corrective RAG · BGE-M3 · BM25 · n8n · Flask · Streamlit · Multimodal AI
 
-## 3. Reinforcement Learning Trees (RLT) — Research & Applied ML
+[View Nexus v1.1 →](https://github.com/shahd-ai/Nexus_v1.1) · [View Nexus →](https://github.com/shahd-ai/Nexus)
+
+## 3. BVMT Analytics — Tunisian Stock Market AI & Financial NLP
+- Company-specific **LSTM** forecasting with **Monte Carlo uncertainty estimation** and confidence intervals.
+- Financial **NLP pipeline** (web scraping, **CamemBERT**, LSTM) turning French financial news into sentiment scores.
+
+**Tech:** Python · PyTorch · LSTM · CamemBERT · Monte Carlo · NLP
+
+[View BVMT →](https://github.com/Yacineeeen/Bvmt)
+
+## 4. Reinforcement Learning Trees (RLT) — Research & Applied ML
 - Reproduced a **JASA** research paper and benchmarked **RLT** models against **Random Forest** and **Extra Trees** in Python.
 - Built an experiment-tracking platform with **FastAPI**, **Symfony**, and **MLflow**.
 
 **Tech:** Python · Scikit-learn · FastAPI · Symfony · MLflow
 
-## 4. FIFA World Cup 2022 Analysis
+## 5. FIFA World Cup 2022 Analysis
 - Built an **ETL pipeline** and **Data Warehouse** integrating six datasets with **DAX KPIs**.
 - Delivered interactive **Power BI** dashboards via a **Vercel-hosted** web app.
 
@@ -134,6 +147,9 @@ Production Application & Dashboards
 
 | Repository | Description | Stack |
 |---|---|---|
+| [**Bvmt**](https://github.com/Yacineeeen/Bvmt) | BVMT Analytics — Tunisian stock market forecasting (LSTM + Monte Carlo) & financial NLP | Python · LSTM · CamemBERT · HTML |
+| [**Nexus_v1.1**](https://github.com/shahd-ai/Nexus_v1.1) | Multimodal insurance claim triage with Corrective RAG (BGE-M3 + BM25 + RRF) & n8n agents | Python · RAG · Jupyter · n8n |
+| [**Nexus**](https://github.com/shahd-ai/Nexus) | Core Nexus CarClaim AI multimodal insurance claim triage prototype | Python · Jupyter · NLP · Vision |
 | [**thalessemia_backend_mytask**](https://github.com/Yacineeeen/thalessemia_backend_mytask) | .NET backend API for thalassemia patient data, treatment tracking & clinical support | C# · .NET · SQL Express |
 | [**thalessemia_Frontend_mytaskk**](https://github.com/Yacineeeen/thalessemia_Frontend_mytaskk) | Frontend web interface for the thalassemia medical management platform | Angular · JavaScript |
 | [**AgriFarm_Website**](https://github.com/Yacineeeen/AgriFarm_Website) | Digital agriculture web platform for managing and monitoring farming projects | Symfony · PHP · CSS |
