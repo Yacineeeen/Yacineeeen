@@ -111,13 +111,15 @@ Production Application & Dashboards
 
 **Tech:** Python · LangGraph · Qwen2.5-Coder · LoRA · ChromaDB · LightGBM · Pydantic v2 · Docker
 
-[View Repository (Private Collaborator) →](https://github.com/wiem2002/Multi-Agents-Pipeline-DevOps-MLOps)
+[View Repository (team project) →](https://github.com/wiem2002/Multi-Agents-Pipeline-DevOps-MLOps)
 
 ## 2. Nexus CarClaim AI — Multimodal Insurance Claim Triage
 - Developed the **Corrective RAG agent**: hybrid retrieval (**BGE-M3 + BM25** with **RRF fusion**) and a deterministic layer that verifies every LLM citation against contract clauses.
 - Orchestrated **Document and Vision agents** via an **n8n workflow**, **Flask API**, and **Streamlit** interface.
 
 **Tech:** Corrective RAG · BGE-M3 · BM25 · n8n · Flask · Streamlit · Multimodal AI
+
+<!-- ✏️ TO FILL IN: link to the CarClaim repository once it is on GitHub -->
 
 ## 3. BVMT Analytics — Tunisian Stock Market AI & Financial NLP
 - Company-specific **LSTM** forecasting with **Monte Carlo uncertainty estimation** and confidence intervals.
@@ -148,21 +150,29 @@ Production Application & Dashboards
 
 **Tech:** Power BI · DAX · ETL · Data Warehousing · Vercel
 
+<!-- ✏️ TO FILL IN: link to the repository or the Vercel app -->
+
 ---
 
 # Public GitHub Repositories
 
 | Repository | Description | Stack |
 |---|---|---|
-| [**Bvmt**](https://github.com/Yacineeeen/Bvmt) | BVMT Analytics — Tunisian stock market forecasting (LSTM + Monte Carlo) & financial NLP | Python · LSTM · CamemBERT · HTML |
-| [**Nexus_v1.1**](https://github.com/shahd-ai/Nexus_v1.1) | Reinforcement Learning Tree (RLT) — End-to-end ML pipeline, benchmarking & MLflow | Python · RLT · MLflow · Streamlit |
-| [**Nexus**](https://github.com/shahd-ai/Nexus) | Health Insurance ML — Claims cost prediction, client clustering & fraud detection | Python · Scikit-learn · Jupyter |
-| [**thalessemia_backend_mytask**](https://github.com/Yacineeeen/thalessemia_backend_mytask) | .NET backend API for thalassemia patient data, treatment tracking & clinical support | C# · .NET · SQL Express |
-| [**thalessemia_Frontend_mytaskk**](https://github.com/Yacineeeen/thalessemia_Frontend_mytaskk) | Frontend web interface for the thalassemia medical management platform | Angular · JavaScript |
-| [**AgriFarm_Website**](https://github.com/Yacineeeen/AgriFarm_Website) | Digital agriculture web platform for managing and monitoring farming projects | Symfony · PHP · CSS |
-| [**AgriFarm_Desktop_App**](https://github.com/Yacineeeen/AgriFarm_Desktop_App) | Desktop application for agricultural project, crop & resource management | Java |
-| [**Smart_nautical_club**](https://github.com/Yacineeeen/Smart_nautical_club) | Desktop app for nautical club operations, boat reservations & event scheduling | C++ · Qt |
-| [**Donation_Website**](https://github.com/Yacineeeen/Donation_Website) | Responsive donation platform to manage campaigns and track contributions | PHP · HTML · CSS · JS |
+| [**Bvmt**](https://github.com/Yacineeeen/Bvmt) | BVMT Analytics — per-company LSTM stock forecasts with uncertainty bands & French news sentiment (CamemBERT) | Python · Keras · CamemBERT · Angular · PHP |
+| [**thalessemia_backend_mytask**](https://github.com/Yacineeeen/thalessemia_backend_mytask) | ASP.NET Core API for thalassemia patient records: transfusions, chelation, visits | C# · .NET 8 · EF Core · SQL Server |
+| [**thalessemia_Frontend_mytaskk**](https://github.com/Yacineeeen/thalessemia_Frontend_mytaskk) | Angular interface for the thalassemia patient management platform | Angular · TypeScript · Tailwind |
+| [**AgriFarm_Website**](https://github.com/Yacineeeen/AgriFarm_Website) | Farm management web platform with a predictive-maintenance ML model | Symfony · PHP · scikit-learn · Flask |
+| [**AgriFarm_Desktop_App**](https://github.com/Yacineeeen/AgriFarm_Desktop_App) | JavaFX farm management app: crops, livestock, sales, machinery, billing | Java · JavaFX · MySQL |
+| [**Smart_nautical_club**](https://github.com/Yacineeeen/Smart_nautical_club) | Qt app for a nautical club with OpenCV face detection and Arduino integration | C++ · Qt · OpenCV · Arduino |
+| [**Donation_Website**](https://github.com/Yacineeeen/Donation_Website) | Charity platform: donation campaigns, events & sponsors, auctions, blog | PHP · MySQL · JS |
+
+### Team repositories I contributed to
+
+| Repository | Description | Stack |
+|---|---|---|
+| [**Multi-Agents-Pipeline-DevOps-MLOps**](https://github.com/wiem2002/Multi-Agents-Pipeline-DevOps-MLOps) | Multi-agent CI/CD efficiency & FinOps platform | Python · LangGraph · RAG · LoRA |
+| [**Nexus_v1.1**](https://github.com/shahd-ai/Nexus_v1.1) | Reinforcement Learning Trees (RLT): end-to-end ML pipeline, benchmarking & MLflow | Python · MLflow · Streamlit |
+| [**Nexus**](https://github.com/shahd-ai/Nexus) | Health insurance ML: claims cost prediction, client clustering & fraud detection | Python · scikit-learn · Jupyter |
 
 ---
 
