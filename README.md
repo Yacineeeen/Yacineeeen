@@ -76,24 +76,34 @@ A claim comes in with documents and photos; Document and Vision agents read them
 
 ---
 
-### 🤖 Multi-Agent DevOps / MLOps platform — CI/CD efficiency & FinOps
+### 🤖 AgentDeploy — multi-agent DevOps / MLOps platform
 
-Agents that make CI/CD pipelines cheaper and faster: **LightGBM** predicts build time, **Test Impact Analysis** picks the tests worth running, and a **RAG pipeline (ChromaDB)** with a **LoRA-fine-tuned Qwen2.5-Coder** proposes Dockerfile and GitHub Actions patches. Agents talk through strict **Pydantic v2** JSON contracts, with **human-in-the-loop** approval before anything changes.
+A team platform where specialised agents monitor, diagnose, repair and deploy, coordinated by **LangGraph**. I built **Agent A7, CI/CD efficiency & FinOps**, which makes pipelines cheaper and faster: **LightGBM** predicts build time, **Test Impact Analysis** picks the tests worth running, and a **RAG pipeline (ChromaDB)** with a **LoRA-fine-tuned Qwen2.5-Coder** proposes Dockerfile and GitHub Actions patches. Agents talk through strict **Pydantic v2** JSON contracts, with **human-in-the-loop** approval before anything changes.
 
 <img src="https://img.shields.io/badge/LangGraph-0B2233?style=flat-square&logo=langgraph&logoColor=5EEAD4" alt="LangGraph"> <img src="https://img.shields.io/badge/Qwen2.5--Coder-0B2233?style=flat-square" alt="Qwen2.5-Coder"> <img src="https://img.shields.io/badge/LoRA-0B2233?style=flat-square" alt="LoRA"> <img src="https://img.shields.io/badge/ChromaDB-0B2233?style=flat-square" alt="ChromaDB"> <img src="https://img.shields.io/badge/LightGBM-0B2233?style=flat-square" alt="LightGBM"> <img src="https://img.shields.io/badge/Pydantic_v2-0B2233?style=flat-square&logo=pydantic&logoColor=5EEAD4" alt="Pydantic v2"> <img src="https://img.shields.io/badge/Docker-0B2233?style=flat-square&logo=docker&logoColor=5EEAD4" alt="Docker">
 
 <details>
-<summary><b>See AgentDeploy, the build-time agent</b></summary>
+<summary><b>See Agent A7 and its 7 modules</b></summary>
 
 <br>
 
 <img src="assets/projects/agentdeploy.gif" width="100%" alt="AgentDeploy demo">
 
+| Module | What it does |
+|---|---|
+| Duration predictor | Predicts how long a CI run will take |
+| Test selector | Picks the tests affected by a change |
+| Cache optimizer | Finds missing or weak caching in workflows |
+| Docker optimizer | Suggests lighter Dockerfiles |
+| Runner autoscaler | Sizes the CI runner pool from forecast load |
+| FinOps advisor | Recommends the cheapest runner for a workflow |
+| Carbon scheduler | Shifts jobs to lower-carbon hours |
+
 - Quantile **LightGBM** trained on 146k CI runs: median absolute error of **23.5 s**, and 78% of runs fall inside the predicted interval (target: 80%).
 - A change goes through automatically only when risk is low and confidence is high; otherwise a person decides.
 </details>
 
-📂 [Team repository →](https://github.com/wiem2002/Multi-Agents-Pipeline-DevOps-MLOps)
+📂 [Agent A7 code →](https://github.com/wiem2002/Multi-Agents-Pipeline-DevOps-MLOps/tree/main/Backend/Agents/Agent-CI-CD-Efficiency-FinOps) · [Team repository →](https://github.com/wiem2002/Multi-Agents-Pipeline-DevOps-MLOps)
 
 ---
 
@@ -137,8 +147,8 @@ An **ETL pipeline** and **data warehouse** that integrate six datasets, **63 DAX
 
 | Project | What it is | Stack | |
 |---|---|---|---|
-| **Reinforcement Learning Trees (RLT)** | Reproduction of a JASA paper; RLT benchmarked against Random Forest and Extra Trees, with an experiment-tracking platform | Python · scikit-learn · FastAPI · Symfony · MLflow | [repo](https://github.com/shahd-ai/Nexus_v1.1) |
-| **Health Insurance ML** | Claims cost regression (Random Forest), client segmentation (KMeans), fraud detection (Isolation Forest) | Python · scikit-learn · Jupyter | [repo](https://github.com/shahd-ai/Nexus) |
+| **Reinforcement Learning Trees (RLT)** | Reproduction of a JASA paper; RLT benchmarked against Random Forest and Extra Trees, with an experiment-tracking platform | Python · scikit-learn · FastAPI · Symfony · MLflow | [team repo](https://github.com/shahd-ai/Nexus_v1.1) |
+| **Health Insurance ML** | Claims cost regression (Random Forest), client segmentation (KMeans), fraud detection (Isolation Forest) | Python · scikit-learn · Jupyter | [team repo](https://github.com/shahd-ai/Nexus) |
 | **SeniTech** | Insect recognition from photos (MobileNetV2, 99.3% test accuracy) and cork-oak phenology forecasting | Python · TensorFlow · scikit-learn | private team repo |
 | **Semiconductor time series** | Stationarity tests and a 24-month forecast on FRED economic data | Time-series analysis | course project |
 | **Arabic land-title OCR** (BH Bank) | EasyOCR + LLMs turning official Arabic land titles into validated JSON | Python · EasyOCR · LLMs | internship project |
