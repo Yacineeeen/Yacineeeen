@@ -152,12 +152,12 @@ An **ETL pipeline** and **data warehouse** that integrate six datasets, **63 DAX
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**AgriFarm Web**](https://github.com/Yacineeeen/AgriFarm_Website) | Farm management platform with a Random Forest maintenance-status model | Symfony · PHP · MySQL · scikit-learn · Flask |
-| [**AgriFarm Desktop**](https://github.com/Yacineeeen/AgriFarm_Desktop_App) | JavaFX farm app: crops, livestock, sales, machinery, billing | Java · JavaFX · MySQL · Stripe |
+| [**AgriFarm Web**](https://github.com/Yacineeeen/AgriFarm_Website) | Farm management platform with a Random Forest maintenance-status model. **My part:** crop studies | Symfony · PHP · MySQL · scikit-learn · Flask |
+| [**AgriFarm Desktop**](https://github.com/Yacineeeen/AgriFarm_Desktop_App) | JavaFX farm app: crops, livestock, sales, machinery, billing. **My part:** crop studies | Java · JavaFX · MySQL · Stripe |
 | [**Thalassemia API**](https://github.com/Yacineeeen/thalessemia_backend_mytask) | ASP.NET Core API for thalassemia patient records (Extech Clouds) | C# · .NET 8 · EF Core · SQL Server |
 | [**Thalassemia UI**](https://github.com/Yacineeeen/thalessemia_Frontend_mytaskk) | Angular interface for the same platform | Angular · TypeScript · Tailwind |
-| [**Smart Nautical Club**](https://github.com/Yacineeeen/Smart_nautical_club) | Qt club manager with OpenCV face detection and Arduino | C++ · Qt · OpenCV · Arduino |
-| [**Sadaka**](https://github.com/Yacineeeen/Donation_Website) | Charity platform: campaigns, events, auctions, blog | PHP · MySQL · JavaScript |
+| [**Smart Nautical Club**](https://github.com/Yacineeeen/Smart_nautical_club) | Qt club manager with OpenCV face detection and Arduino. **My part:** stock management | C++ · Qt · OpenCV · Arduino |
+| [**Sadaka**](https://github.com/Yacineeeen/Donation_Website) | Charity platform in plain PHP MVC: campaigns, events, auctions, blog, JWT sign-in | PHP · MySQL · JavaScript |
 | **Lost from Light** | 2D game with three levels | C++ |
 
 </details>
