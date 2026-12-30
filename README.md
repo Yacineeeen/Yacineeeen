@@ -147,13 +147,13 @@ A team project that turns farm photos, weather and soil data into advice a farme
 **My part:** plant disease detection and the phenology web app.
 
 - 🍃 **Plant disease detection:** recognises 38 crop and disease classes from a leaf photo. I compared MobileNet, EfficientNetB0 and VGG16 with transfer learning on about 88,000 images; MobileNet did best, with about 95% validation accuracy on a public dataset.
-- 🌳 **Phenology web app:** a Dash dashboard that shows the yearly cycle of cork oaks at five stations in north-west Tunisia, with projections to 2030, a warming-scenario builder, user accounts and a chatbot (PhenoBot).
+- 🌳 **Phenology web app:** a Dash dashboard that shows the yearly cycle of cork oaks, with projections to 2030, a warming-scenario builder, user accounts and a chatbot (PhenoBot).
 
 <img src="https://img.shields.io/badge/TensorFlow-0B2233?style=flat-square&logo=tensorflow&logoColor=5EEAD4" alt="TensorFlow"> <img src="https://img.shields.io/badge/MobileNet-0B2233?style=flat-square" alt="MobileNet"> <img src="https://img.shields.io/badge/VGG16-0B2233?style=flat-square" alt="VGG16"> <img src="https://img.shields.io/badge/Dash-0B2233?style=flat-square&logo=plotly&logoColor=5EEAD4" alt="Dash"> <img src="https://img.shields.io/badge/Flask-0B2233?style=flat-square&logo=flask&logoColor=5EEAD4" alt="Flask"> <img src="https://img.shields.io/badge/EfficientNet-0B2233?style=flat-square" alt="EfficientNet"> <img src="https://img.shields.io/badge/TFLite-0B2233?style=flat-square" alt="TFLite"> <img src="https://img.shields.io/badge/Grok-0B2233?style=flat-square" alt="Grok"> <img src="https://img.shields.io/badge/scikit--learn-0B2233?style=flat-square&logo=scikitlearn&logoColor=5EEAD4" alt="scikit-learn"> <img src="https://img.shields.io/badge/Time_series-0B2233?style=flat-square" alt="Time series">
 
-<img src="assets/projects/senitech-phenology-app.png" width="100%" alt="Phenology web app: predicted 2024 cycle of cork oaks at Khroufa">
+<img src="assets/projects/senitech-app-demo.png" width="100%" alt="Phenology web app with demo data">
 
-<p align="center"><i>The phenology app: predicted 2024 cycle at the Khroufa station</i></p>
+<p align="center"><i>The phenology app, shown with invented demo data; the research data is confidential</i></p>
 
 <details>
 <summary><b>More detail</b></summary>
@@ -185,17 +185,13 @@ A team project that turns farm photos, weather and soil data into advice a farme
 
 <img src="assets/projects/senitech-mobile.jpg" width="100%" alt="SeniTech mobile mockups">
 
-**Cork-oak budburst window by station: the higher the station, the later the buds**
-
-<img src="assets/projects/senitech-budburst.png" width="100%" alt="Cork-oak budburst window by station">
-
 **Planned architecture**
 
-<img src="assets/projects/senitech-architecture.jpg" width="100%" alt="SeniTech architecture">
+<img src="assets/projects/senitech-pipeline.jpg" width="100%" alt="SeniTech architecture">
 
 </details>
 
-🔒 Private team repository
+🔒 Private team repository and confidential research data
 
 ---
 
