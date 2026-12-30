@@ -142,18 +142,29 @@ An **ETL pipeline** and **data warehouse** that integrate six datasets, **63 DAX
 
 ### 🌱 SeniTech — AI assistant for Tunisian farmers
 
-A team project that turns farm photos, weather and soil data into advice a farmer can act on. **Insect recognition** compares MobileNetV2, EfficientNetB0 and EfficientNetB7 on 15 pest and disease classes; an **AI agent** then routes the photo and writes a recommendation. **Phenology models** estimate when cork oaks bud, from 45 years of climate data at five stations in north-west Tunisia.
+A team project that turns farm photos, weather and soil data into advice a farmer can act on.
 
-<img src="https://img.shields.io/badge/TensorFlow-0B2233?style=flat-square&logo=tensorflow&logoColor=5EEAD4" alt="TensorFlow"> <img src="https://img.shields.io/badge/MobileNetV2-0B2233?style=flat-square" alt="MobileNetV2"> <img src="https://img.shields.io/badge/EfficientNet-0B2233?style=flat-square" alt="EfficientNet"> <img src="https://img.shields.io/badge/TFLite-0B2233?style=flat-square" alt="TFLite"> <img src="https://img.shields.io/badge/Grok-0B2233?style=flat-square" alt="Grok"> <img src="https://img.shields.io/badge/scikit--learn-0B2233?style=flat-square&logo=scikitlearn&logoColor=5EEAD4" alt="scikit-learn"> <img src="https://img.shields.io/badge/Time_series-0B2233?style=flat-square" alt="Time series">
+**My part:** plant disease detection and the phenology web app.
 
-<img src="assets/projects/senitech-web.gif" width="100%" alt="SeniTech web mockups: dashboard, irrigation and phenology">
+- 🍃 **Plant disease detection:** recognises 38 crop and disease classes from a leaf photo. I compared MobileNet, EfficientNetB0 and VGG16 with transfer learning on about 88,000 images; MobileNet did best, with about 95% validation accuracy on a public dataset.
+- 🌳 **Phenology web app:** a Dash dashboard that shows the yearly cycle of cork oaks at five stations in north-west Tunisia, with projections to 2030, a warming-scenario builder, user accounts and a chatbot (PhenoBot).
 
-<p align="center"><i>Interface mockups</i></p>
+<img src="https://img.shields.io/badge/TensorFlow-0B2233?style=flat-square&logo=tensorflow&logoColor=5EEAD4" alt="TensorFlow"> <img src="https://img.shields.io/badge/MobileNet-0B2233?style=flat-square" alt="MobileNet"> <img src="https://img.shields.io/badge/VGG16-0B2233?style=flat-square" alt="VGG16"> <img src="https://img.shields.io/badge/Dash-0B2233?style=flat-square&logo=plotly&logoColor=5EEAD4" alt="Dash"> <img src="https://img.shields.io/badge/Flask-0B2233?style=flat-square&logo=flask&logoColor=5EEAD4" alt="Flask"> <img src="https://img.shields.io/badge/EfficientNet-0B2233?style=flat-square" alt="EfficientNet"> <img src="https://img.shields.io/badge/TFLite-0B2233?style=flat-square" alt="TFLite"> <img src="https://img.shields.io/badge/Grok-0B2233?style=flat-square" alt="Grok"> <img src="https://img.shields.io/badge/scikit--learn-0B2233?style=flat-square&logo=scikitlearn&logoColor=5EEAD4" alt="scikit-learn"> <img src="https://img.shields.io/badge/Time_series-0B2233?style=flat-square" alt="Time series">
+
+<img src="assets/projects/senitech-phenology-app.png" width="100%" alt="Phenology web app: predicted 2024 cycle of cork oaks at Khroufa">
+
+<p align="center"><i>The phenology app: predicted 2024 cycle at the Khroufa station</i></p>
 
 <details>
 <summary><b>More detail</b></summary>
 
 <br>
+
+**Plant disease detection: MobileNet on nine test photos, eight correct**
+
+<img src="assets/projects/senitech-plant-disease.jpg" width="100%" alt="MobileNet predictions on nine leaf photos">
+
+**The whole team project**
 
 | Objective | Approach |
 |---|---|
@@ -162,8 +173,13 @@ A team project that turns farm photos, weather and soil data into advice a farme
 | Save water and fertilizer | Irrigation needs from rainfall and soil data |
 | Sell at the right time | Price and demand forecasting |
 
-- **MobileNetV2** was chosen for deployment: close to the larger models, but light enough to run as **TFLite** on a phone.
-- Images were cleaned before training: corrupted, blurred and duplicate files were checked and classes balanced.
+- **Insect recognition** compares MobileNetV2, EfficientNetB0 and EfficientNetB7 on 15 pest and disease classes; an **AI agent** then routes the photo and writes a recommendation.
+- **MobileNetV2** was chosen for deployment there: close to the larger models, but light enough to run as **TFLite** on a phone.
+- Insect images were cleaned before training: corrupted, blurred and duplicate files were checked and classes balanced.
+
+**Web mockups**
+
+<img src="assets/projects/senitech-web.gif" width="100%" alt="SeniTech web mockups: dashboard, irrigation and phenology">
 
 **Mobile mockups**
 
