@@ -62,14 +62,17 @@ A claim comes in with documents and photos; Document and Vision agents read them
 
 <img src="https://img.shields.io/badge/Corrective_RAG-0B2233?style=flat-square" alt="Corrective RAG"> <img src="https://img.shields.io/badge/BGE--M3-0B2233?style=flat-square" alt="BGE-M3"> <img src="https://img.shields.io/badge/BM25-0B2233?style=flat-square" alt="BM25"> <img src="https://img.shields.io/badge/n8n-0B2233?style=flat-square&logo=n8n&logoColor=5EEAD4" alt="n8n"> <img src="https://img.shields.io/badge/Flask-0B2233?style=flat-square&logo=flask&logoColor=5EEAD4" alt="Flask"> <img src="https://img.shields.io/badge/Streamlit-0B2233?style=flat-square&logo=streamlit&logoColor=5EEAD4" alt="Streamlit"> <img src="https://img.shields.io/badge/Multimodal-0B2233?style=flat-square" alt="Multimodal">
 
+<a href="https://github.com/Yacineeeen/CarClaim-Nexus"><img src="https://raw.githubusercontent.com/Yacineeeen/CarClaim-Nexus/main/docs/images/demo.gif" width="100%" alt="CarClaim AI demo"></a>
+
 <details>
 <summary><b>More detail</b></summary>
 
 - Agents orchestrated through an **n8n** workflow, exposed with a **Flask** API and a **Streamlit** interface.
-- 📂 Repository, screenshots and demo video: **coming soon**.
-
-<!-- ✏️ TO FILL IN from "Projects Github": repo link, 2 screenshots, demo link -->
+- Splitting the contract per article instead of by fixed size raised retrieval **MRR from 0.54 to 0.79**.
+- Routing to standard processing, a claims handler or an expert follows fixed rules, never an LLM decision.
 </details>
+
+📂 [Repository →](https://github.com/Yacineeeen/CarClaim-Nexus) · 🎬 [Demo video →](https://youtu.be/6I13wFk5pX4)
 
 ---
 
@@ -79,15 +82,37 @@ Agents that make CI/CD pipelines cheaper and faster: **LightGBM** predicts build
 
 <img src="https://img.shields.io/badge/LangGraph-0B2233?style=flat-square&logo=langgraph&logoColor=5EEAD4" alt="LangGraph"> <img src="https://img.shields.io/badge/Qwen2.5--Coder-0B2233?style=flat-square" alt="Qwen2.5-Coder"> <img src="https://img.shields.io/badge/LoRA-0B2233?style=flat-square" alt="LoRA"> <img src="https://img.shields.io/badge/ChromaDB-0B2233?style=flat-square" alt="ChromaDB"> <img src="https://img.shields.io/badge/LightGBM-0B2233?style=flat-square" alt="LightGBM"> <img src="https://img.shields.io/badge/Pydantic_v2-0B2233?style=flat-square&logo=pydantic&logoColor=5EEAD4" alt="Pydantic v2"> <img src="https://img.shields.io/badge/Docker-0B2233?style=flat-square&logo=docker&logoColor=5EEAD4" alt="Docker">
 
+<details>
+<summary><b>See AgentDeploy, the build-time agent</b></summary>
+
+<br>
+
+<img src="assets/projects/agentdeploy.gif" width="100%" alt="AgentDeploy demo">
+
+- Quantile **LightGBM** trained on 146k CI runs: median absolute error of **23.5 s**, and 78% of runs fall inside the predicted interval (target: 80%).
+- A change goes through automatically only when risk is low and confidence is high; otherwise a person decides.
+</details>
+
 📂 [Team repository →](https://github.com/wiem2002/Multi-Agents-Pipeline-DevOps-MLOps)
 
 ---
 
 ### 📈 BVMT Analytics — Tunisian stock market AI & financial NLP
 
-Built at **NaSoft**. One **LSTM per listed company** (40 companies) forecasting up to 21 trading days ahead, served as a median with P10–P90 bands; French financial news scored by **CamemBERT + LSTM** and linked to the stock it mentions; an **Angular** dashboard on a **PHP/MySQL** API. Every model is compared against a naive baseline, and the metrics are stored per company.
+Built at **NaSoft**. One **LSTM per listed company** (39 companies) forecasting up to 21 trading days ahead, served as a median with P10–P90 bands; French financial news scored by **CamemBERT + LSTM** and linked to the stock it mentions; an **Angular** dashboard on a **PHP/MySQL** API. Every model is compared against a naive baseline, and the metrics are stored per company.
 
 <img src="https://img.shields.io/badge/LSTM-0B2233?style=flat-square" alt="LSTM"> <img src="https://img.shields.io/badge/Keras-0B2233?style=flat-square&logo=keras&logoColor=5EEAD4" alt="Keras"> <img src="https://img.shields.io/badge/CamemBERT-0B2233?style=flat-square&logo=huggingface&logoColor=5EEAD4" alt="CamemBERT"> <img src="https://img.shields.io/badge/Monte_Carlo-0B2233?style=flat-square" alt="Monte Carlo"> <img src="https://img.shields.io/badge/Angular-0B2233?style=flat-square&logo=angular&logoColor=5EEAD4" alt="Angular"> <img src="https://img.shields.io/badge/PHP-0B2233?style=flat-square&logo=php&logoColor=5EEAD4" alt="PHP"> <img src="https://img.shields.io/badge/MySQL-0B2233?style=flat-square&logo=mysql&logoColor=5EEAD4" alt="MySQL">
+
+<details>
+<summary><b>Screenshots</b></summary>
+
+<br>
+
+| Market overview | LSTM forecast |
+|---|---|
+| <img src="https://raw.githubusercontent.com/Yacineeeen/Bvmt/main/docs/screenshots/market-overview.jpg" alt="Market overview"> | <img src="https://raw.githubusercontent.com/Yacineeeen/Bvmt/main/docs/screenshots/forecast-lstm.jpg" alt="LSTM forecast"> |
+
+</details>
 
 📂 [Repository →](https://github.com/Yacineeeen/Bvmt)
 
@@ -95,17 +120,13 @@ Built at **NaSoft**. One **LSTM per listed company** (40 companies) forecasting 
 
 ### ⚽ FIFA World Cup 2022 — BI & data warehouse
 
-An **ETL pipeline** and **data warehouse** that integrate six datasets, **DAX KPIs**, and interactive **Power BI** dashboards delivered through a **Vercel-hosted** web app.
+An **ETL pipeline** and **data warehouse** that integrate six datasets, **63 DAX measures** and an interactive **Power BI** report, with a **Vercel-hosted** landing page.
 
 <img src="https://img.shields.io/badge/Power_BI-0B2233?style=flat-square&logo=powerbi&logoColor=5EEAD4" alt="Power BI"> <img src="https://img.shields.io/badge/DAX-0B2233?style=flat-square" alt="DAX"> <img src="https://img.shields.io/badge/ETL-0B2233?style=flat-square" alt="ETL"> <img src="https://img.shields.io/badge/Data_Warehouse-0B2233?style=flat-square" alt="Data Warehouse"> <img src="https://img.shields.io/badge/Vercel-0B2233?style=flat-square&logo=vercel&logoColor=5EEAD4" alt="Vercel">
 
-<details>
-<summary><b>More detail</b></summary>
+<a href="https://github.com/Yacineeeen/World-Cup-BI"><img src="https://raw.githubusercontent.com/Yacineeeen/World-Cup-BI/main/docs/images/web-app.jpg" width="100%" alt="FIFA Data Hub web app"></a>
 
-- 📂 Repository, dashboard screenshots and live link: **coming soon**.
-
-<!-- ✏️ TO FILL IN from "Projects Github": repo link, screenshots, Vercel link -->
-</details>
+📂 [Repository →](https://github.com/Yacineeeen/World-Cup-BI) · 🌐 [Web app →](https://v0-football-data-website-six.vercel.app/)
 
 ---
 
@@ -118,6 +139,8 @@ An **ETL pipeline** and **data warehouse** that integrate six datasets, **DAX KP
 |---|---|---|---|
 | **Reinforcement Learning Trees (RLT)** | Reproduction of a JASA paper; RLT benchmarked against Random Forest and Extra Trees, with an experiment-tracking platform | Python · scikit-learn · FastAPI · Symfony · MLflow | [repo](https://github.com/shahd-ai/Nexus_v1.1) |
 | **Health Insurance ML** | Claims cost regression (Random Forest), client segmentation (KMeans), fraud detection (Isolation Forest) | Python · scikit-learn · Jupyter | [repo](https://github.com/shahd-ai/Nexus) |
+| **SeniTech** | Insect recognition from photos (MobileNetV2, 99.3% test accuracy) and cork-oak phenology forecasting | Python · TensorFlow · scikit-learn | private team repo |
+| **Semiconductor time series** | Stationarity tests and a 24-month forecast on FRED economic data | Time-series analysis | course project |
 | **Arabic land-title OCR** (BH Bank) | EasyOCR + LLMs turning official Arabic land titles into validated JSON | Python · EasyOCR · LLMs | internship project |
 
 </details>
@@ -129,12 +152,13 @@ An **ETL pipeline** and **data warehouse** that integrate six datasets, **DAX KP
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**AgriFarm Web**](https://github.com/Yacineeeen/AgriFarm_Website) | Farm management platform with a Random Forest predictive-maintenance model | Symfony · PHP · MySQL · scikit-learn · Flask |
+| [**AgriFarm Web**](https://github.com/Yacineeeen/AgriFarm_Website) | Farm management platform with a Random Forest maintenance-status model | Symfony · PHP · MySQL · scikit-learn · Flask |
 | [**AgriFarm Desktop**](https://github.com/Yacineeeen/AgriFarm_Desktop_App) | JavaFX farm app: crops, livestock, sales, machinery, billing | Java · JavaFX · MySQL · Stripe |
 | [**Thalassemia API**](https://github.com/Yacineeeen/thalessemia_backend_mytask) | ASP.NET Core API for thalassemia patient records (Extech Clouds) | C# · .NET 8 · EF Core · SQL Server |
 | [**Thalassemia UI**](https://github.com/Yacineeeen/thalessemia_Frontend_mytaskk) | Angular interface for the same platform | Angular · TypeScript · Tailwind |
 | [**Smart Nautical Club**](https://github.com/Yacineeeen/Smart_nautical_club) | Qt club manager with OpenCV face detection and Arduino | C++ · Qt · OpenCV · Arduino |
 | [**Sadaka**](https://github.com/Yacineeeen/Donation_Website) | Charity platform: campaigns, events, auctions, blog | PHP · MySQL · JavaScript |
+| **Lost from Light** | 2D game with three levels | C++ |
 
 </details>
 
