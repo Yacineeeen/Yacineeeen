@@ -1,257 +1,207 @@
 <div align="center">
 
-<img src="assets/banner.png" width="100%" alt="Mohamed Yassine Abidi — Data Science & AI Engineer">
+<img src="assets/banner.svg" width="100%" alt="Mohamed Yassine Abidi — Data Science & AI Engineer">
 
-# Mohamed Yassine Abidi
+<a href="https://github.com/Yacineeeen"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3200&pause=900&color=5EEAD4&center=true&vCenter=true&width=720&lines=Corrective+RAG+%E2%80%94+every+citation+checked+against+the+source;Multi-agent+CI%2FCD+with+LoRA-tuned+Qwen2.5-Coder;Arabic+OCR+%2B+LLMs+for+land-title+documents;Stock+forecasting+%26+French+financial+NLP;Open+to+a+6-month+PFE+from+January+2027" alt="What I build"></a>
 
-### Data Science & AI Engineering Student at ESPRIT
-
-**Applied AI · Generative & Agentic AI · Corrective RAG · NLP & OCR · MLOps · Full-Stack Development**
-
-<br>
-
-<a href="https://www.linkedin.com/in/mohamed-yassine-abidi/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
-
-<a href="https://github.com/Yacineeeen">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</a>
-
-<a href="mailto:Mohamedyassine.Abidi@Esprit.tn">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-</a>
-
-<br><br>
-
-**Seeking a 6-month Final-Year Internship (PFE) in Data Science / AI Engineering starting January 2027**
+<a href="https://www.linkedin.com/in/mohamed-yassine-abidi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:Mohamedyassine.Abidi@Esprit.tn"><img src="https://img.shields.io/badge/Email-0B2233?style=for-the-badge&logo=gmail&logoColor=5EEAD4" alt="Email"></a>
+<a href="#-featured-work"><img src="https://img.shields.io/badge/Projects-0B2233?style=for-the-badge&logo=github&logoColor=5EEAD4" alt="Projects"></a>
+<a href="#-contact"><img src="https://img.shields.io/badge/Open_to_PFE-Jan_2027-14B8A6?style=for-the-badge" alt="Open to PFE from January 2027"></a>
 
 </div>
 
----
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:06131F,50:14B8A6,100:34D399&height=3&section=header" width="100%" alt=""></p>
 
-# About Me
+## `>` whoami
 
-<p align="center">
-  <img src="assets/about-me.png" width="100%" alt="About Mohamed Yassine Abidi">
-</p>
+**Mohamed Yassine Abidi** — Data Science & AI engineering student at **ESPRIT**, Tunisia.
 
-I'm a **Data Science & Artificial Intelligence Engineering student at ESPRIT** (2022 – Present) with hands-on experience across **Machine Learning, Deep Learning, NLP, Agentic AI, and Full-Stack Development**.
-
-I enjoy designing complete end-to-end systems where AI models are backed by clean engineering, strict validation, and real-world usability:
-
-```text
-Raw Data / Documents
-        ↓
-ETL / OCR / Hybrid Retrieval
-        ↓
-ML / Deep Learning / Multi-Agent AI
-        ↓
-Deterministic Validation & Evaluation
-        ↓
-FastAPI / .NET / Flask API
-        ↓
-Production Application & Dashboards
-```
-
----
-
-# Technical Stack
-
-<p align="center">
-  <img src="assets/stack.png" width="100%" alt="AI & Software Engineering Stack">
-</p>
-
-### Core Technologies
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Symfony](https://img.shields.io/badge/Symfony-000000?style=flat-square&logo=symfony&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=flat-square&logo=neo4j&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-
----
-
-# Experience
-
-### Data Science Intern — NaSoft *(07/2026 – 08/2026)*
-- Developed **BVMT Analytics**, an AI-powered platform for Tunisian stock market forecasting using company-specific **LSTM** models with **Monte Carlo uncertainty estimation** and confidence intervals.
-- Built a financial **NLP pipeline** (web scraping, **CamemBERT**, LSTM) to convert French financial news into sentiment scores.
-- [View BVMT Repository →](https://github.com/Yacineeeen/Bvmt)
-
-### Data Science Intern — BH Bank *(07/2025 – 08/2025)*
-- Designed and engineered an automated processing pipeline to extract, clean, and structure complex **Arabic text** from official land titles.
-- Integrated **EasyOCR** and **LLMs** to parse unstructured documents into validated **JSON** outputs through a custom interactive interface.
-
-### Software Intern — Extech Clouds *(06/2024 – 07/2024)*
-- Developed a full-stack medical web application (**.NET, Angular, SQL Express**) to improve the monitoring and management of patients with thalassemia.
-
----
-
-# Featured Projects
-
-<p align="center">
-  <img src="assets/projects.png" width="100%" alt="Featured Projects">
-</p>
-
-## 1. Multi-Agent DevOps / MLOps Platform
-- Built **Agent CI/CD efficiency & FinOps**: **LightGBM** build-time prediction, **Test Impact Analysis**, and **Dockerfile / GitHub Actions** patching via a **RAG pipeline (ChromaDB)** and **LoRA-fine-tuned Qwen2.5-Coder**.
-- Enforced strict inter-agent JSON contracts (**Pydantic v2**) with **human-in-the-loop** approval.
-
-**Tech:** Python · LangGraph · Qwen2.5-Coder · LoRA · ChromaDB · LightGBM · Pydantic v2 · Docker
-
-[View Repository (team project) →](https://github.com/wiem2002/Multi-Agents-Pipeline-DevOps-MLOps)
-
-## 2. Nexus CarClaim AI — Multimodal Insurance Claim Triage
-- Developed the **Corrective RAG agent**: hybrid retrieval (**BGE-M3 + BM25** with **RRF fusion**) and a deterministic layer that verifies every LLM citation against contract clauses.
-- Orchestrated **Document and Vision agents** via an **n8n workflow**, **Flask API**, and **Streamlit** interface.
-
-**Tech:** Corrective RAG · BGE-M3 · BM25 · n8n · Flask · Streamlit · Multimodal AI
-
-<!-- ✏️ TO FILL IN: link to the CarClaim repository once it is on GitHub -->
-
-## 3. BVMT Analytics — Tunisian Stock Market AI & Financial NLP
-- Company-specific **LSTM** forecasting with **Monte Carlo uncertainty estimation** and confidence intervals.
-- Financial **NLP pipeline** (web scraping, **CamemBERT**, LSTM) turning French financial news into sentiment scores.
-
-**Tech:** Python · PyTorch · LSTM · CamemBERT · Monte Carlo · NLP
-
-[View BVMT →](https://github.com/Yacineeeen/Bvmt)
-
-## 4. Reinforcement Learning Trees (RLT) — Research & Applied ML
-- Reproduced a **JASA** research paper and benchmarked **RLT** models against **Random Forest** and **Extra Trees** in Python.
-- Built an experiment-tracking platform with **FastAPI**, **Symfony**, and **MLflow**.
-
-**Tech:** Python · Scikit-learn · FastAPI · Symfony · MLflow · Streamlit
-
-[View RLT Pipeline (Nexus_v1.1) →](https://github.com/shahd-ai/Nexus_v1.1)
-
-## 5. Health Insurance ML — Claims, Segmentation & Fraud Detection
-- Applied ML pipeline on health insurance data (`dataassurance.csv`) covering **claims cost regression (Random Forest)**, **client segmentation (KMeans)**, and **fraud / anomaly detection (Isolation Forest)** for DSO monitoring.
-
-**Tech:** Python · Scikit-learn · Random Forest · KMeans · Isolation Forest · Jupyter
-
-[View Health Insurance ML (Nexus) →](https://github.com/shahd-ai/Nexus)
-
-## 6. FIFA World Cup 2022 Analysis
-- Built an **ETL pipeline** and **Data Warehouse** integrating six datasets with **DAX KPIs**.
-- Delivered interactive **Power BI** dashboards via a **Vercel-hosted** web app.
-
-**Tech:** Power BI · DAX · ETL · Data Warehousing · Vercel
-
-<!-- ✏️ TO FILL IN: link to the repository or the Vercel app -->
-
----
-
-# Public GitHub Repositories
-
-| Repository | Description | Stack |
-|---|---|---|
-| [**Bvmt**](https://github.com/Yacineeeen/Bvmt) | BVMT Analytics — per-company LSTM stock forecasts with uncertainty bands & French news sentiment (CamemBERT) | Python · Keras · CamemBERT · Angular · PHP |
-| [**thalessemia_backend_mytask**](https://github.com/Yacineeeen/thalessemia_backend_mytask) | ASP.NET Core API for thalassemia patient records: transfusions, chelation, visits | C# · .NET 8 · EF Core · SQL Server |
-| [**thalessemia_Frontend_mytaskk**](https://github.com/Yacineeeen/thalessemia_Frontend_mytaskk) | Angular interface for the thalassemia patient management platform | Angular · TypeScript · Tailwind |
-| [**AgriFarm_Website**](https://github.com/Yacineeeen/AgriFarm_Website) | Farm management web platform with a predictive-maintenance ML model | Symfony · PHP · scikit-learn · Flask |
-| [**AgriFarm_Desktop_App**](https://github.com/Yacineeeen/AgriFarm_Desktop_App) | JavaFX farm management app: crops, livestock, sales, machinery, billing | Java · JavaFX · MySQL |
-| [**Smart_nautical_club**](https://github.com/Yacineeeen/Smart_nautical_club) | Qt app for a nautical club with OpenCV face detection and Arduino integration | C++ · Qt · OpenCV · Arduino |
-| [**Donation_Website**](https://github.com/Yacineeeen/Donation_Website) | Charity platform: donation campaigns, events & sponsors, auctions, blog | PHP · MySQL · JS |
-
-### Team repositories I contributed to
-
-| Repository | Description | Stack |
-|---|---|---|
-| [**Multi-Agents-Pipeline-DevOps-MLOps**](https://github.com/wiem2002/Multi-Agents-Pipeline-DevOps-MLOps) | Multi-agent CI/CD efficiency & FinOps platform | Python · LangGraph · RAG · LoRA |
-| [**Nexus_v1.1**](https://github.com/shahd-ai/Nexus_v1.1) | Reinforcement Learning Trees (RLT): end-to-end ML pipeline, benchmarking & MLflow | Python · MLflow · Streamlit |
-| [**Nexus**](https://github.com/shahd-ai/Nexus) | Health insurance ML: claims cost prediction, client clustering & fraud detection | Python · scikit-learn · Jupyter |
-
----
-
-# Learning Roadmap & Education
-
-<p align="center">
-  <img src="assets/roadmap.png" width="100%" alt="AI & Data Science Engineering Roadmap">
-</p>
-
-### ESPRIT — Engineering Degree in ICT (Data Science & AI) *(2022 – Present)*
-**Ibn Mandhour High School** — Computer Science *(Graduated with honors)*
-
-### Certifications
-- **NVIDIA AI & Data Science:** Building Transformer-Based NLP Applications · Building AI Agents with Multimodal Models · Building LLM Applications With Prompt Engineering · Generative AI with Diffusion Models · Rapid Application Development with LLMs
-- **AWS:** Cloud Foundation
-- **Blockchain (Hedera):** Hedera Certified Foundation (HCF) · Hedera Certified Developer Associate (HCDA) · Hedera Business Foundation (HBF)
-- **Web Development:** Software Engineering & Web Development Bootcamp (GOMYCODE)
-
-### Languages
-
-| Language | Level |
-|---|---|
-| French | B2 |
-| English | B2 |
-
----
-
-# GitHub Activity
-
-<p align="center">
-  <img src="assets/github.png" width="100%" alt="GitHub Analytics Overview">
-</p>
-
-<p align="center">
-
-<img
-  width="49%"
-  src="https://github-stats-extended.vercel.app/api?username=Yacineeeen&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
-  alt="Mohamed Yassine Abidi GitHub statistics"
-/>
-
-<img
-  width="39%"
-  src="https://github-stats-extended.vercel.app/api/top-langs/?username=Yacineeeen&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
-  alt="Mohamed Yassine Abidi top languages"
-/>
-
-</p>
-
-<p align="center">
-
-<img
-  width="95%"
-  src="https://github-readme-activity-graph.vercel.app/graph?username=Yacineeeen&theme=tokyo-night&hide_border=true&area=true&custom_title=Mohamed%20Yassine%20Abidi%27s%20Contribution%20Graph"
-  alt="Mohamed Yassine Abidi contribution activity"
-/>
-
-</p>
-
----
-
-# Let's Connect
+I like building complete systems rather than isolated notebooks: data and documents come in, models and agents do the work, a deterministic layer checks the output, and an API and a real interface put it in front of users.
 
 <div align="center">
 
-I'm currently looking for a **6-month Final-Year Internship (PFE) in Data Science / AI Engineering starting January 2027**.
+| | |
+|---|---|
+| **Available** | 6-month final-year internship (PFE) in Data Science / AI — from January 2027 |
+| **School** | ESPRIT — Engineering degree in ICT, Data Science & AI (2022 – present) |
+| **Focus** | RAG · Agentic AI · NLP & OCR · Time-series forecasting · MLOps |
+| **Languages** | French (B2) · English (B2) |
+
+</div>
+
+```text
+Raw data / documents ─► ETL · OCR · hybrid retrieval ─► ML · DL · multi-agent AI
+                     ─► deterministic validation & evaluation ─► FastAPI · .NET · Flask ─► app & dashboards
+```
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:06131F,50:14B8A6,100:34D399&height=3&section=header" width="100%" alt=""></p>
+
+## `>` experience
+
+```text
+2026 · Jul–Aug   Data Science Intern — NaSoft
+                 BVMT Analytics: per-company LSTM forecasts with Monte Carlo uncertainty bands,
+                 and a French financial-news sentiment pipeline (scraping, CamemBERT, LSTM).
+
+2025 · Jul–Aug   Data Science Intern — BH Bank
+                 Automated pipeline that extracts, cleans and structures Arabic text from official
+                 land titles: EasyOCR + LLMs → validated JSON, behind an interactive interface.
+
+2024 · Jun–Jul   Software Intern — Extech Clouds
+                 Full-stack medical app (.NET, Angular, SQL Express) to follow patients with thalassemia.
+```
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:06131F,50:14B8A6,100:34D399&height=3&section=header" width="100%" alt=""></p>
+
+## `>` featured work
+
+### 🚗 Nexus CarClaim AI — multimodal insurance claim triage
+
+A claim comes in with documents and photos; Document and Vision agents read them, and a **Corrective RAG agent** checks the claim against the insurance contract. I built the Corrective RAG agent: **hybrid retrieval (BGE-M3 + BM25, fused with RRF)** and a deterministic layer that **verifies every citation the LLM makes against the contract clauses** before an answer is accepted.
+
+<img src="https://img.shields.io/badge/Corrective_RAG-0B2233?style=flat-square" alt="Corrective RAG"> <img src="https://img.shields.io/badge/BGE--M3-0B2233?style=flat-square" alt="BGE-M3"> <img src="https://img.shields.io/badge/BM25-0B2233?style=flat-square" alt="BM25"> <img src="https://img.shields.io/badge/n8n-0B2233?style=flat-square&logo=n8n&logoColor=5EEAD4" alt="n8n"> <img src="https://img.shields.io/badge/Flask-0B2233?style=flat-square&logo=flask&logoColor=5EEAD4" alt="Flask"> <img src="https://img.shields.io/badge/Streamlit-0B2233?style=flat-square&logo=streamlit&logoColor=5EEAD4" alt="Streamlit"> <img src="https://img.shields.io/badge/Multimodal-0B2233?style=flat-square" alt="Multimodal">
+
+<details>
+<summary><b>More detail</b></summary>
+
+- Agents orchestrated through an **n8n** workflow, exposed with a **Flask** API and a **Streamlit** interface.
+- 📂 Repository, screenshots and demo video: **coming soon**.
+
+<!-- ✏️ TO FILL IN from "Projects Github": repo link, 2 screenshots, demo link -->
+</details>
+
+---
+
+### 🤖 Multi-Agent DevOps / MLOps platform — CI/CD efficiency & FinOps
+
+Agents that make CI/CD pipelines cheaper and faster: **LightGBM** predicts build time, **Test Impact Analysis** picks the tests worth running, and a **RAG pipeline (ChromaDB)** with a **LoRA-fine-tuned Qwen2.5-Coder** proposes Dockerfile and GitHub Actions patches. Agents talk through strict **Pydantic v2** JSON contracts, with **human-in-the-loop** approval before anything changes.
+
+<img src="https://img.shields.io/badge/LangGraph-0B2233?style=flat-square&logo=langgraph&logoColor=5EEAD4" alt="LangGraph"> <img src="https://img.shields.io/badge/Qwen2.5--Coder-0B2233?style=flat-square" alt="Qwen2.5-Coder"> <img src="https://img.shields.io/badge/LoRA-0B2233?style=flat-square" alt="LoRA"> <img src="https://img.shields.io/badge/ChromaDB-0B2233?style=flat-square" alt="ChromaDB"> <img src="https://img.shields.io/badge/LightGBM-0B2233?style=flat-square" alt="LightGBM"> <img src="https://img.shields.io/badge/Pydantic_v2-0B2233?style=flat-square&logo=pydantic&logoColor=5EEAD4" alt="Pydantic v2"> <img src="https://img.shields.io/badge/Docker-0B2233?style=flat-square&logo=docker&logoColor=5EEAD4" alt="Docker">
+
+📂 [Team repository →](https://github.com/wiem2002/Multi-Agents-Pipeline-DevOps-MLOps)
+
+---
+
+### 📈 BVMT Analytics — Tunisian stock market AI & financial NLP
+
+Built at **NaSoft**. One **LSTM per listed company** (40 companies) forecasting up to 21 trading days ahead, served as a median with P10–P90 bands; French financial news scored by **CamemBERT + LSTM** and linked to the stock it mentions; an **Angular** dashboard on a **PHP/MySQL** API. Every model is compared against a naive baseline, and the metrics are stored per company.
+
+<img src="https://img.shields.io/badge/LSTM-0B2233?style=flat-square" alt="LSTM"> <img src="https://img.shields.io/badge/Keras-0B2233?style=flat-square&logo=keras&logoColor=5EEAD4" alt="Keras"> <img src="https://img.shields.io/badge/CamemBERT-0B2233?style=flat-square&logo=huggingface&logoColor=5EEAD4" alt="CamemBERT"> <img src="https://img.shields.io/badge/Monte_Carlo-0B2233?style=flat-square" alt="Monte Carlo"> <img src="https://img.shields.io/badge/Angular-0B2233?style=flat-square&logo=angular&logoColor=5EEAD4" alt="Angular"> <img src="https://img.shields.io/badge/PHP-0B2233?style=flat-square&logo=php&logoColor=5EEAD4" alt="PHP"> <img src="https://img.shields.io/badge/MySQL-0B2233?style=flat-square&logo=mysql&logoColor=5EEAD4" alt="MySQL">
+
+📂 [Repository →](https://github.com/Yacineeeen/Bvmt)
+
+---
+
+### ⚽ FIFA World Cup 2022 — BI & data warehouse
+
+An **ETL pipeline** and **data warehouse** that integrate six datasets, **DAX KPIs**, and interactive **Power BI** dashboards delivered through a **Vercel-hosted** web app.
+
+<img src="https://img.shields.io/badge/Power_BI-0B2233?style=flat-square&logo=powerbi&logoColor=5EEAD4" alt="Power BI"> <img src="https://img.shields.io/badge/DAX-0B2233?style=flat-square" alt="DAX"> <img src="https://img.shields.io/badge/ETL-0B2233?style=flat-square" alt="ETL"> <img src="https://img.shields.io/badge/Data_Warehouse-0B2233?style=flat-square" alt="Data Warehouse"> <img src="https://img.shields.io/badge/Vercel-0B2233?style=flat-square&logo=vercel&logoColor=5EEAD4" alt="Vercel">
+
+<details>
+<summary><b>More detail</b></summary>
+
+- 📂 Repository, dashboard screenshots and live link: **coming soon**.
+
+<!-- ✏️ TO FILL IN from "Projects Github": repo link, screenshots, Vercel link -->
+</details>
+
+---
+
+<details>
+<summary><b>🔬 Research & team ML projects</b></summary>
 
 <br>
 
-<a href="https://www.linkedin.com/in/mohamed-yassine-abidi/">
-  <img src="https://img.shields.io/badge/LinkedIn-Mohamed_Yassine_Abidi-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
+| Project | What it is | Stack | |
+|---|---|---|---|
+| **Reinforcement Learning Trees (RLT)** | Reproduction of a JASA paper; RLT benchmarked against Random Forest and Extra Trees, with an experiment-tracking platform | Python · scikit-learn · FastAPI · Symfony · MLflow | [repo](https://github.com/shahd-ai/Nexus_v1.1) |
+| **Health Insurance ML** | Claims cost regression (Random Forest), client segmentation (KMeans), fraud detection (Isolation Forest) | Python · scikit-learn · Jupyter | [repo](https://github.com/shahd-ai/Nexus) |
+| **Arabic land-title OCR** (BH Bank) | EasyOCR + LLMs turning official Arabic land titles into validated JSON | Python · EasyOCR · LLMs | internship project |
 
-<a href="mailto:Mohamedyassine.Abidi@Esprit.tn">
-  <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-</a>
+</details>
 
-<br><br>
+<details>
+<summary><b>🛠️ Software engineering projects</b></summary>
 
-**Building intelligent, agentic, and production-ready AI systems.**
+<br>
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**AgriFarm Web**](https://github.com/Yacineeeen/AgriFarm_Website) | Farm management platform with a Random Forest predictive-maintenance model | Symfony · PHP · MySQL · scikit-learn · Flask |
+| [**AgriFarm Desktop**](https://github.com/Yacineeeen/AgriFarm_Desktop_App) | JavaFX farm app: crops, livestock, sales, machinery, billing | Java · JavaFX · MySQL · Stripe |
+| [**Thalassemia API**](https://github.com/Yacineeeen/thalessemia_backend_mytask) | ASP.NET Core API for thalassemia patient records (Extech Clouds) | C# · .NET 8 · EF Core · SQL Server |
+| [**Thalassemia UI**](https://github.com/Yacineeeen/thalessemia_Frontend_mytaskk) | Angular interface for the same platform | Angular · TypeScript · Tailwind |
+| [**Smart Nautical Club**](https://github.com/Yacineeeen/Smart_nautical_club) | Qt club manager with OpenCV face detection and Arduino | C++ · Qt · OpenCV · Arduino |
+| [**Sadaka**](https://github.com/Yacineeeen/Donation_Website) | Charity platform: campaigns, events, auctions, blog | PHP · MySQL · JavaScript |
+
+</details>
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:06131F,50:14B8A6,100:34D399&height=3&section=header" width="100%" alt=""></p>
+
+## `>` stack
+
+**AI · LLMs · Agents**
+<img src="https://img.shields.io/badge/PyTorch-0B2233?style=flat-square&logo=pytorch&logoColor=5EEAD4" alt="PyTorch"> <img src="https://img.shields.io/badge/Transformers-0B2233?style=flat-square&logo=huggingface&logoColor=5EEAD4" alt="Transformers"> <img src="https://img.shields.io/badge/LangGraph-0B2233?style=flat-square&logo=langgraph&logoColor=5EEAD4" alt="LangGraph"> <img src="https://img.shields.io/badge/LangChain-0B2233?style=flat-square&logo=langchain&logoColor=5EEAD4" alt="LangChain"> <img src="https://img.shields.io/badge/ChromaDB-0B2233?style=flat-square" alt="ChromaDB"> <img src="https://img.shields.io/badge/LoRA-0B2233?style=flat-square" alt="LoRA"> <img src="https://img.shields.io/badge/n8n-0B2233?style=flat-square&logo=n8n&logoColor=5EEAD4" alt="n8n">
+
+**ML · Data**
+<img src="https://img.shields.io/badge/Python-0B2233?style=flat-square&logo=python&logoColor=5EEAD4" alt="Python"> <img src="https://img.shields.io/badge/scikit--learn-0B2233?style=flat-square&logo=scikitlearn&logoColor=5EEAD4" alt="scikit-learn"> <img src="https://img.shields.io/badge/Keras-0B2233?style=flat-square&logo=keras&logoColor=5EEAD4" alt="Keras"> <img src="https://img.shields.io/badge/LightGBM-0B2233?style=flat-square" alt="LightGBM"> <img src="https://img.shields.io/badge/pandas-0B2233?style=flat-square&logo=pandas&logoColor=5EEAD4" alt="pandas"> <img src="https://img.shields.io/badge/Power_BI-0B2233?style=flat-square&logo=powerbi&logoColor=5EEAD4" alt="Power BI"> <img src="https://img.shields.io/badge/EasyOCR-0B2233?style=flat-square" alt="EasyOCR">
+
+**Serving · MLOps**
+<img src="https://img.shields.io/badge/FastAPI-0B2233?style=flat-square&logo=fastapi&logoColor=5EEAD4" alt="FastAPI"> <img src="https://img.shields.io/badge/Flask-0B2233?style=flat-square&logo=flask&logoColor=5EEAD4" alt="Flask"> <img src="https://img.shields.io/badge/Docker-0B2233?style=flat-square&logo=docker&logoColor=5EEAD4" alt="Docker"> <img src="https://img.shields.io/badge/MLflow-0B2233?style=flat-square&logo=mlflow&logoColor=5EEAD4" alt="MLflow"> <img src="https://img.shields.io/badge/Streamlit-0B2233?style=flat-square&logo=streamlit&logoColor=5EEAD4" alt="Streamlit"> <img src="https://img.shields.io/badge/AWS-0B2233?style=flat-square&logo=amazonwebservices&logoColor=5EEAD4" alt="AWS"> <img src="https://img.shields.io/badge/Vercel-0B2233?style=flat-square&logo=vercel&logoColor=5EEAD4" alt="Vercel">
+
+**Software · Databases**
+<img src="https://img.shields.io/badge/.NET-0B2233?style=flat-square&logo=dotnet&logoColor=5EEAD4" alt=".NET"> <img src="https://img.shields.io/badge/Angular-0B2233?style=flat-square&logo=angular&logoColor=5EEAD4" alt="Angular"> <img src="https://img.shields.io/badge/React-0B2233?style=flat-square&logo=react&logoColor=5EEAD4" alt="React"> <img src="https://img.shields.io/badge/Symfony-0B2233?style=flat-square&logo=symfony&logoColor=5EEAD4" alt="Symfony"> <img src="https://img.shields.io/badge/Java-0B2233?style=flat-square&logo=openjdk&logoColor=5EEAD4" alt="Java"> <img src="https://img.shields.io/badge/C%2B%2B_%2F_Qt-0B2233?style=flat-square&logo=qt&logoColor=5EEAD4" alt="C++ / Qt"> <img src="https://img.shields.io/badge/MySQL-0B2233?style=flat-square&logo=mysql&logoColor=5EEAD4" alt="MySQL"> <img src="https://img.shields.io/badge/MongoDB-0B2233?style=flat-square&logo=mongodb&logoColor=5EEAD4" alt="MongoDB"> <img src="https://img.shields.io/badge/Neo4j-0B2233?style=flat-square&logo=neo4j&logoColor=5EEAD4" alt="Neo4j">
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:06131F,50:14B8A6,100:34D399&height=3&section=header" width="100%" alt=""></p>
+
+## `>` certifications
+
+<details>
+<summary><b>NVIDIA · AWS · Hedera · GOMYCODE</b></summary>
+
+<br>
+
+| Certification | Issuer |
+|---|---|
+| Building Transformer-Based NLP Applications | NVIDIA Deep Learning Institute |
+| Building AI Agents with Multimodal Models | NVIDIA Deep Learning Institute |
+| Building LLM Applications With Prompt Engineering | NVIDIA Deep Learning Institute |
+| Generative AI with Diffusion Models | NVIDIA Deep Learning Institute |
+| Rapid Application Development with LLMs | NVIDIA Deep Learning Institute |
+| Cloud Foundations | AWS |
+| Hedera Certified Foundation (HCF) · Developer Associate (HCDA) · Business Foundation (HBF) | Hedera |
+| Software Engineering & Web Development Bootcamp | GOMYCODE |
+
+</details>
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:06131F,50:14B8A6,100:34D399&height=3&section=header" width="100%" alt=""></p>
+
+## `>` github activity
+
+<div align="center">
+
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=Yacineeeen&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&bg_color=06131F&title_color=5EEAD4&icon_color=34D399" alt="GitHub statistics">
+<img width="40%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Yacineeeen&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=06131F&title_color=5EEAD4" alt="Top languages">
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Yacineeeen&bg_color=06131F&color=5EEAD4&line=34D399&point=E6FFFA&area=true&hide_border=true&custom_title=Contribution%20graph" alt="Contribution graph">
 
 </div>
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:06131F,50:14B8A6,100:34D399&height=3&section=header" width="100%" alt=""></p>
+
+## `>` contact
+
+<div align="center">
+
+**Looking for a 6-month final-year internship (PFE) in Data Science / AI Engineering — from January 2027**
+
+RAG · Agentic AI · NLP & OCR · Forecasting · MLOps
+
+<a href="https://www.linkedin.com/in/mohamed-yassine-abidi/"><img src="https://img.shields.io/badge/LinkedIn-Mohamed_Yassine_Abidi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:Mohamedyassine.Abidi@Esprit.tn"><img src="https://img.shields.io/badge/Email-Contact_me-0B2233?style=for-the-badge&logo=gmail&logoColor=5EEAD4" alt="Email"></a>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06131F,50:0B2233,100:14B8A6&height=110&section=footer" width="100%" alt="">
