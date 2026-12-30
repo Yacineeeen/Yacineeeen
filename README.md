@@ -140,6 +140,49 @@ An **ETL pipeline** and **data warehouse** that integrate six datasets, **63 DAX
 
 ---
 
+### 🌱 SeniTech — AI assistant for Tunisian farmers
+
+A team project that turns farm photos, weather and soil data into advice a farmer can act on. **Insect recognition** compares MobileNetV2, EfficientNetB0 and EfficientNetB7 on 15 pest and disease classes; an **AI agent** then routes the photo and writes a recommendation. **Phenology models** estimate when cork oaks bud, from 45 years of climate data at five stations in north-west Tunisia.
+
+<img src="https://img.shields.io/badge/TensorFlow-0B2233?style=flat-square&logo=tensorflow&logoColor=5EEAD4" alt="TensorFlow"> <img src="https://img.shields.io/badge/MobileNetV2-0B2233?style=flat-square" alt="MobileNetV2"> <img src="https://img.shields.io/badge/EfficientNet-0B2233?style=flat-square" alt="EfficientNet"> <img src="https://img.shields.io/badge/TFLite-0B2233?style=flat-square" alt="TFLite"> <img src="https://img.shields.io/badge/Grok-0B2233?style=flat-square" alt="Grok"> <img src="https://img.shields.io/badge/scikit--learn-0B2233?style=flat-square&logo=scikitlearn&logoColor=5EEAD4" alt="scikit-learn"> <img src="https://img.shields.io/badge/Time_series-0B2233?style=flat-square" alt="Time series">
+
+<img src="assets/projects/senitech-web.gif" width="100%" alt="SeniTech web mockups: dashboard, irrigation and phenology">
+
+<p align="center"><i>Interface mockups</i></p>
+
+<details>
+<summary><b>More detail</b></summary>
+
+<br>
+
+| Objective | Approach |
+|---|---|
+| Reduce crop losses | Pest and disease recognition from photos, with an urgency level and a recommendation |
+| Follow crop growth | Budburst, flowering and leaf-fall models, with projections to 2030 |
+| Save water and fertilizer | Irrigation needs from rainfall and soil data |
+| Sell at the right time | Price and demand forecasting |
+
+- **MobileNetV2** was chosen for deployment: close to the larger models, but light enough to run as **TFLite** on a phone.
+- Images were cleaned before training: corrupted, blurred and duplicate files were checked and classes balanced.
+
+**Mobile mockups**
+
+<img src="assets/projects/senitech-mobile.jpg" width="100%" alt="SeniTech mobile mockups">
+
+**Cork-oak budburst window by station: the higher the station, the later the buds**
+
+<img src="assets/projects/senitech-budburst.png" width="100%" alt="Cork-oak budburst window by station">
+
+**Planned architecture**
+
+<img src="assets/projects/senitech-architecture.jpg" width="100%" alt="SeniTech architecture">
+
+</details>
+
+🔒 Private team repository
+
+---
+
 <details>
 <summary><b>🔬 Research & team ML projects</b></summary>
 
@@ -149,7 +192,6 @@ An **ETL pipeline** and **data warehouse** that integrate six datasets, **63 DAX
 |---|---|---|---|
 | **Reinforcement Learning Trees (RLT)** | Reproduction of a JASA paper; RLT benchmarked against Random Forest and Extra Trees, with an experiment-tracking platform | Python · scikit-learn · FastAPI · Symfony · MLflow | [team repo](https://github.com/shahd-ai/Nexus_v1.1) |
 | **Health Insurance ML** | Claims cost regression (Random Forest), client segmentation (KMeans), fraud detection (Isolation Forest) | Python · scikit-learn · Jupyter | [team repo](https://github.com/shahd-ai/Nexus) |
-| **SeniTech** | Insect recognition from photos (MobileNetV2, 99.3% test accuracy) and cork-oak phenology forecasting | Python · TensorFlow · scikit-learn | private team repo |
 | **Semiconductor time series** | Stationarity tests and a 24-month forecast on FRED economic data | Time-series analysis | course project |
 | **Arabic land-title OCR** (BH Bank) | EasyOCR + LLMs turning official Arabic land titles into validated JSON | Python · EasyOCR · LLMs | internship project |
 
